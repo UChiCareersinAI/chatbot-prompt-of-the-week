@@ -1,4 +1,4 @@
-LAST SYNCED: December 3, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
+LAST SYNCED: December 4, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
 
 ---
 
@@ -219,3 +219,35 @@ At the end, tell me the two patterns that showed up across my answers and give m
 Be direct. Don’t flatter me.
 
 Tip: Use voice mode, or at least say your answers out loud before typing them. Typed answers hide the filler words, rambling, and long pauses that sink real interviews. Don’t paste confidential details from past internships.
+
+# November 24
+
+The Opportunity:Between department listservs, RSO emails, and Career Advancement newsletters, great events get buried in your inbox. Connect Claude to your email (Outlook or Gmail) and let it pull the relevant events, speaker, and networking events into one list, so you can quickly plan your week without missing opportunities!
+
+The Output:
+
+A short, date-sorted list of upcoming events that match your interests, each with the date, time, location, registration link, and the newsletter it came from.
+
+The Prompt: I'm a [year] studying [major], interested in [field, e.g., policy, AI, climate tech, startups]. Search my inbox for newsletters and event emails from the past [two weeks], including [e.g., the Climate and Energy newsletter, department listservs, RSO emails]. List upcoming events between [date] and [date] that fit my interests, sorted by date, with the time, location, registration link, any registration deadline, and which email it came from. Flag anything that requires an RSVP soon. Don't reply to, move, or delete any emails. Ask any clarifying question before you start if needed.Tips:
+
+1) Click through to the original email before you register, since Claude can misread a date or time. Run this every Sunday to plan your week.
+
+2) drag newsletters into a "Newsletter" folder as they come into your inbox, have Claude search that folder specifically to keep your inbox clean!
+
+# December 3
+
+The Opportunity: If you've got to pause your job search to focus on exams, set yourself up to dive back into it once the quarter ends! Spend 10 minutes once, now, to pull out the roles in this newsletter that fit you and are expiring during winter break. Then put the list away until finals are over!
+
+The Output: A date-sorted table of roles from this newsletter that close Dec 14 to Jan 14 and match your interests, with a one-sentence reason each one fits. You can plug in the November 24 & 19th newsletters as well!
+
+The Prompt:
+
+Copy this entire newsletter, and the last two issues if you have them, and paste it below this prompt.
+
+I'm a [year] at UChicago studying [major], interested in [role types or fields]. Below is a newsletter with job and internship listings.
+
+Using the listings in the newsletter pasted below, find every role with a due date between December 14 and January 14 that fits my interests. Sort by due date. For each one, give the company, title, location, due date, and one sentence on why it fits me.
+
+Put roles with a rolling, missing, or unclear due date in a separate "check the date" list. Don't guess any dates. Format everything as a table I can paste into a spreadsheet. Include the URLs for each role. Ask one clarifying question before you start if you need it.
+
+Tip: Click through to the original posting to confirm the due date before you save it. Postings added after today won't be in your list, so once you're done with exams run this again with the latest newsletters.
