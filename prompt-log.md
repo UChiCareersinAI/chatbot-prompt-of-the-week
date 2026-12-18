@@ -1,4 +1,4 @@
-LAST SYNCED: December 17, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
+LAST SYNCED: December 18, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
 
 ---
 
@@ -251,3 +251,57 @@ Using the listings in the newsletter pasted below, find every role with a due da
 Put roles with a rolling, missing, or unclear due date in a separate "check the date" list. Don't guess any dates. Format everything as a table I can paste into a spreadsheet. Include the URLs for each role. Ask one clarifying question before you start if you need it.
 
 Tip: Click through to the original posting to confirm the due date before you save it. Postings added after today won't be in your list, so once you're done with exams run this again with the latest newsletters.
+
+# December 10
+
+The Opportunity:Winter break is a great time to turn a class project, research assignment, or side project into something recruiters can see. A clean GitHub repo or portfolio page shows employers how you think, not just what's on your resume. Use the prompt below to package one project before winter quarter starts.
+
+The Output:
+
+A README with a project summary, your role, methods, results, and how to run it, plus a one-line resume bullet and a short description for LinkedIn or your portfolio site.
+
+The Prompt:
+
+I'm a [year] studying [major], interested in [field, e.g., energy analytics, climate policy]. I want to turn this project into a portfolio piece: [describe the project, or upload your code, paper, or slides]. It was [a class project for X / a personal project / a team project where I did Y]. Write a README for GitHub with a clear title, a two-sentence summary, the problem, my approach and tools, key results, and instructions to run or view it. Then write one resume bullet and a 2–3 sentence portfolio description. Flag anything I should remove before posting publicly, like private data or course materials. Ask one clarifying question before you start if you need it.Tips:
+
+Check your course syllabus or ask your professor before posting class work, and credit your teammates by name. Rewrite the descriptions in your own voice.
+
+Career Blurb
+
+As you wrap up finals and head into winter break, take some time to rest and recharge. If you're starting to think about summer plans, now is also a great time to explore internship opportunities. Summer 2027 Metcalf internships are beginning to go live, and this week's newsletter features several new opportunities that are already posted and ready for applications.
+
+Take a look, start exploring, and enjoy a well-deserved winter break!
+
+# December 17
+
+The Opportunity:Have a coffee chat or networking conversation coming up? Make the most of the opportunity by using AI to research your contact, prepare thoughtful questions, and build confidence before the conversation.
+
+The Output:
+
+A personalized coffee chat preparation guide that includes questions tailored to your contact's career path, a brief personal introduction, conversation starters, and a post-meeting thank-you message.
+
+The Prompt:
+
+I'm a [year] at UChicago studying [major], interested in [industry or role type]. I'm preparing for a 20-minute networking conversation with someone who works at [company] as a [job title].
+
+Here is their LinkedIn profile or professional background: [Paste profile information or relevant experience.]
+
+Help me prepare for this conversation by:
+
+1. Identifying three interesting aspects of their career path I could ask about.
+
+2. Developing five thoughtful questions specific to their experience.
+
+3. Writing a 20-second introduction that explains who I am and what I'm exploring.
+
+4. Suggesting two ways I can connect my academic or extracurricular experiences to their work.
+
+5. Providing a strong closing question that could help me identify a useful next step.
+
+Finally, help me draft a concise thank-you message referencing something specific from our conversation.Tips:
+
+Don't just ask AI to generate generic networking questions! Provide your contact's LinkedIn profile or background so the questions are tailored to their actual experiences. You can also use AI to practice answering questions and refine your introduction before the meeting.
+
+Career Blurb
+
+Take 15 minutes this week to strengthen your LinkedIn profile! Update your headline, add recent projects or experiences, refresh your skills section, and connect with professionals working in roles or industries that interest you. Small updates can make your profile more compelling and help you build connections ahead of your next opportunity.
