@@ -1,4 +1,4 @@
-LAST SYNCED: December 24, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
+LAST SYNCED: December 25, 2026. Source of truth: the "Chatbot Prompt of the Week" Google Doc maintained by UChicago Career Advancement.
 
 ---
 
@@ -671,3 +671,23 @@ I'm a [year] studying [major], recruiting for [role type]. Here's a messy brain 
 A messy dump is the point of the activity- a quick list of 15 things beats a polished one of 3. Rewrite the stories in your own voice after they’re generated.
 
 Career Blurb
+
+Hi Joey,
+
+This week, we're highlighting three opportunities to put your ideas into action, explore the startup and venture capital ecosystem, and connect with founders and fellow innovators. Whether you're interested in building something new, collaborating with students from across the Midwest, or exploring early-career opportunities at Chicago startups, these events offer a chance to get involved and make connections.
+
+We hope you'll join us!
+
+1. UChicago Vibecoding Hackathon Winter 2027
+
+- Ready to build something? Join fellow UChicago students for Vibecoding Hackathon Weekend, January 22–24, and develop a project in one of three tracks: Climate & Energy, Healthcare & Pharma, or Cybersecurity & Data Privacy. [Register Your Team Here](https://urldefense.com/v3/__https://us.list-manage.com/XQzp0kU3Ur1?e=e1582072d8&c2id=3a0c5b92946c048e8ceb491bcdb226ca__;!!BpyFHLRN4TMTrA!6lVyZKTKXt8XPtR1dpdyi5qj-ZpDj2vDSVzP2MX-DN9CGSA2zdiYGjeqxVpB0d3kZcchw9pK0AbL34N2MrskU2YuEceA$)
+
+1. Third Coast Foundry Hackathon
+
+- Take your ideas to San Francisco for a 24-hour hackathon bringing together 80 students from eight Midwest universities. Build across tracks in manufacturing, logistics, agriculture and food, or healthcare. Open to all majors and class years, with travel, lodging, and meals covered for selected UChicago students. Apply by January 24! [Learn More & Apply Here](https://urldefense.com/v3/__https://us.list-manage.com/gQbIFsftJtn?e=e1582072d8&c2id=3a0c5b92946c048e8ceb491bcdb226ca__;!!BpyFHLRN4TMTrA!6lVyZKTKXt8XPtR1dpdyi5qj-ZpDj2vDSVzP2MX-DN9CGSA2zdiYGjeqxVpB0d3kZcchw9pK0AbL34N2MrskU27DxNRr$)
+
+1. The Reverse Pitch
+
+- Interested in internships or full-time opportunities in Chicago's startup and venture capital scene? Hear directly from Chicago founders as they pitch UChicago students on what they're building and the opportunities available to join their teams—before roles are even posted! Stick around afterward to connect with founders and investors from Superior Studios. Food will be provided! Join us Tuesday, January 19, from 5–7 p.m. [Register Here](https://urldefense.com/v3/__https://us.list-manage.com/r96M4dSAO9e?e=e1582072d8&c2id=3a0c5b92946c048e8ceb491bcdb226ca__;!!BpyFHLRN4TMTrA!6lVyZKTKXt8XPtR1dpdyi5qj-ZpDj2vDSVzP2MX-DN9CGSA2zdiYGjeqxVpB0d3kZcchw9pK0AbL34N2MrskU5c2KbE7$) and complete the [Employer Preference Form](https://urldefense.com/v3/__https://us.list-manage.com/5yybbE_4x5f?e=e1582072d8&c2id=3a0c5b92946c048e8ceb491bcdb226ca__;!!BpyFHLRN4TMTrA!6lVyZKTKXt8XPtR1dpdyi5qj-ZpDj2vDSVzP2MX-DN9CGSA2zdiYGjeqxVpB0d3kZcchw9pK0AbL34N2MrskU8KokqK_$) so founders can review your interests and resume ahead of the event.
+
+- Joey (Careers in Tech)
